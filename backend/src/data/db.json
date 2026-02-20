@@ -1,0 +1,13 @@
+{
+  "products": [],
+  "categories": [
+    {
+      "id": "991374e7-5670-4048-9d00-f4e5e8cd2765",
+      "name": "Sport"
+    },
+    {
+      "id": "70b83664-c4ad-45e7-933e-93e66743e624",
+      "name": "fashion"
+    }
+  ]
+}
